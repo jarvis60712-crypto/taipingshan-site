@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>分頁 01</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-web01">
+
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="回首頁">
+      <img src="img/logo.png" alt="Logo">
+    </a>
+
+    <nav class="site-nav" aria-label="主選單">
+      <ul class="nav-left">
+        <li><a href="#about">關於</a></li>
+        <li><a href="web01.html">作品</a></li>
+      </ul>
+
+      <ul class="nav-right">
+        <li><a href="index.html" title="首頁"><img src="img/home.png" alt="首頁"></a></li>
+        <li><a href="index.html" title="服務"><img src="img/service.png" alt="服務"></a></li>
+        <li><a href="index.html" data-action="prev" title="上一張"><img src="img/prev.svg" alt="上一頁"></a></li>
+        <li><a href="#" data-action="next" title="下一頁"><img src="img/next.svg" alt="下一頁"></a></li>
+        <li><a href="#" data-action="menu" title="選單" aria-haspopup="true" aria-expanded="false"><img src="img/menu.png" alt="選單"></a></li>
+        <li><a href="index.html" data-action="exit" title="登出"><img src="img/logout.png" alt="登出"></a></li>
+      </ul>
+
+      <div class="menu-panel" hidden>
+        <a href="index.html">首頁</a>
+        <a href="web01.html">分頁 01</a>
+        <a href="web02.html">分頁 02</a>
+        <a href="web03.html">分頁 03</a>
+        <a href="web04.html">分頁 04</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    <div class="content">
+      <img class="photo-oval" src="img/web01-photo.png" alt="圖二">
+      <p class="caption">圖二</p>
+    </div>
+  </main>
+
+  <footer class="site-footer"></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+/* ===== Reset ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { min-height: 100%; }
+body {
+  font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  color: #000;
+  background: #ffa72d;
+}
+ul { list-style: none; }
+a { color: inherit; text-decoration: none; }
+img { display: block; }
+
+/* ===== Header（高 120px，Logo 置中） ===== */
+.site-header {
+  position: relative;
+  height: 120px;
+  background: #ffddaa url("img/banner.png") center / 100% 100% no-repeat;  /* banner.png 為 header 橫幅 */
+  border: 1px solid #000;
+}
+.logo {
+  position: absolute;
+  top: 0;
+  left: 45.9%;          /* Logo 約在 882px 處 */
+  z-index: 2;
+}
+.logo img { width: 135px; height: 120px; }
+
+/* ===== Nav ===== */
+.site-nav {
+  position: absolute;
+  inset: 0;
+}
+.nav-left,
+.nav-right {
+  position: absolute;
+  display: flex;
+  align-items: center;
+}
+.nav-left {
+  left: 14.6%;          /* 約 280px / 1920px */
+  bottom: 14px;
+  gap: 50px;
+  font-size: 20px;
+}
+.nav-left a:hover { text-decoration: underline; }
+
+.nav-right {
+  right: 10.9%;         /* 右緣約 1711px / 1920px */
+  bottom: 6px;
+  gap: 52px;
+}
+.nav-right img { height: 38px; width: auto; }
+.nav-right a { display: block; transition: opacity .2s; }
+.nav-right a:hover { opacity: .6; }
+
+/* ===== Main（內容範圍：1295 × 718，框線不顯示） ===== */
+.site-main {
+  min-height: 822px;
+  background: #fdc26d;
+  border: 1px solid #000;
+  border-top: none;
+  padding-top: 48px;
+}
+.content {
+  width: 67.45%;         /* 1295 / 1920 */
+  max-width: 1295px;
+  min-height: 718px;
+  margin: 0 auto;
+  position: relative;
+  left: -10px;           /* 設計稿內容框偏左約 10px */
+  /* border: 1px solid red;  ← 需要檢視範圍時再開啟 */
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  height: 138px;
+  background: #ffa72d;
+}
+
+/* ===== 首頁內容：主圖 + 圖說 ===== */
+.content .photo {
+  width: 77.9%;          /* 1009 / 1295 */
+  height: auto;
+}
+.content .caption {
+  position: absolute;
+  left: 81.85%;          /* 約 1060px / 1295px */
+  top: 647px;
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+/* ===== 分頁 web01 ===== */
+.page-web01 .site-main {
+  background: #fdc26d url("img/1795677793997____1.png") center / 100% 100% no-repeat;
+  padding-top: 60px;
+}
+.page-web01 .content {
+  left: 0;
+  width: 66.6%;          /* 1279 / 1920 */
+  max-width: 1279px;
+  min-height: 668px;
+}
+.page-web01 .photo-oval {
+  position: absolute;
+  left: 14.9%;           /* 約 190px / 1279px */
+  top: 0;
+  width: 69.7%;          /* 891 / 1279 */
+  height: auto;
+}
+.page-web01 .caption {
+  left: 81.2%;           /* 約 1038px / 1279px */
+  top: 619px;
+}
+
+/* ===== 分頁 web02 ===== */
+.page-web02 .site-main {
+  background: #fdc26d url("img/1795677967273____1.png") center / 100% 100% no-repeat;
+  padding-top: 30px;
+}
+.page-web02 .logo { left: 904px; top: 6px; }      /* 此頁 Logo 較小 */
+.page-web02 .logo img { width: 122px; height: 108px; }
+.page-web02 .content {
+  left: 0;
+  width: 66.8%;          /* 1283 / 1920 */
+  max-width: 1283px;
+  min-height: 761px;
+}
+.page-web02 .photo-rect {
+  position: absolute;
+  left: 0.6%;            /* 約 8px / 1283px */
+  top: 0;
+  width: 89.5%;          /* 1148 / 1283 */
+  height: auto;
+}
+.page-web02 .caption {
+  left: 95.1%;           /* 約 1220px / 1283px */
+  top: 724px;
+}
+
+/* ===== 分頁 web03 ===== */
+.page-web03 .site-main {
+  background: #fdc26d url("img/1795678055770____1.png") center / 100% 100% no-repeat;
+  padding-top: 60px;
+}
+.page-web03 .content {
+  left: 0;
+  width: 66.6%;          /* 1279 / 1920 */
+  max-width: 1279px;
+  min-height: 668px;
+}
+.page-web03 .content img { position: absolute; height: auto; }
+.page-web03 .p-pano  { left: 0.2%;  top: 0;     width: 100%; }
+.page-web03 .p-gate  { left: 12.4%; top: 360px; width: 36.4%; }   /* 465px */
+.page-web03 .p-house { left: 48.7%; top: 360px; width: 32.1%; }   /* 411px */
+.page-web03 .caption { left: 83.6%; top: 624px; }
+
+/* ===== 分頁 web04（文字頁） ===== */
+.page-web04 .site-main {
+  background: #fdc26d url("img/1795678097052____1.png") center / 100% 100% no-repeat;
+}
+.page-web04 .text-block {
+  width: 1490px;
+  margin: -10px 0 0 -4px;     /* 設計稿文字略超出內容框 */
+  font-size: 48px;
+  line-height: 58px;
+  color: #000;
+}
+
+/* ===== 選單面板（點選單圖示展開） ===== */
+.menu-panel {
+  position: absolute;
+  right: 10.9%;
+  top: 100%;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  min-width: 160px;
+  background: #ffddaa;
+  border: 1px solid #000;
+}
+.menu-panel[hidden] { display: none; }
+.menu-panel a { padding: 12px 20px; font-size: 20px; }
+.menu-panel a:hover { background: #fdc26d; }
